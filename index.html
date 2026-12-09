@@ -1,19 +1,16 @@
-'<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Organiza+ — Início</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
   <header>
     <div class="container-topo">
       <div class="marca-topo">
-        <svg class="logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg class="logo-svg" viewBox="0 0 64 64" fill="none">
           <rect width="64" height="64" rx="16" fill="#0284C7"/>
           <rect x="13" y="14" width="16" height="36" rx="4" fill="#E0F2FE"/>
           <rect x="35" y="14" width="16" height="24" rx="4" fill="#38BDF8"/>
@@ -21,9 +18,10 @@
         </svg>
         <div>
           <h1>Organiza+</h1>
-          <p>Gerenciador visual de tarefas pessoais e escolares</p>
+          <p>Gerenciador de tarefas do dia a dia e da escola</p>
         </div>
       </div>
+
       <nav>
         <a href="index.html">Início</a>
         <a href="tarefas.html">Tarefas</a>
@@ -38,14 +36,14 @@
     <section class="bloco">
       <div class="hero-flex">
         <div class="hero-texto">
-          <h2>Organize sua rotina em um só quadro</h2>
-          <p>Adicione suas tarefas, marque o que ainda depende de confirmação, acompanhe tudo no calendário e salve direto no navegador.</p>
+          <h2>Organize suas tarefas em um só lugar</h2>
+          <p>Anote o que você precisa fazer, marque o que ainda não tem certeza e acompanhe tudo no calendário.</p>
           <a href="tarefas.html" class="botao-azul">Adicionar tarefa</a>
           <a href="calendario.html" class="botao-azul">Ver calendário</a>
 
           <div class="progresso-box">
             <div class="progresso-topo">
-              <span>Progresso geral</span>
+              <span>Progresso</span>
               <span id="texto-progresso">0%</span>
             </div>
             <div class="barra-fundo">
@@ -64,48 +62,48 @@
     <section class="grade-3">
       <div class="coluna">
         <h3>Confirmadas</h3>
-        <div class="cartao-resumo cartao-resumo-flex">
+        <a href="tarefas.html" class="cartao-resumo cartao-resumo-flex" style="text-decoration: none; color: inherit;">
           <div>
             <span>Para fazer</span>
             <strong id="qtd-pendentes" class="numero">0</strong>
           </div>
-          <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="52" height="52" viewBox="0 0 56 56" fill="none">
             <rect width="56" height="56" rx="14" fill="#E0F2FE"/>
             <circle cx="28" cy="28" r="14" stroke="#0284C7" stroke-width="4"/>
             <path d="M28 20V28L33 32" stroke="#0369A1" stroke-width="4" stroke-linecap="round"/>
           </svg>
-        </div>
+        </a>
       </div>
 
       <div class="coluna">
         <h3>A confirmar</h3>
-        <div class="cartao-resumo cartao-resumo-flex">
+        <a href="tarefas.html" class="cartao-resumo cartao-resumo-flex" style="text-decoration: none; color: inherit;">
           <div>
-            <span>Ainda em aberto</span>
+            <span>Ainda em dúvida</span>
             <strong id="qtd-incertas" class="numero">0</strong>
           </div>
-          <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="52" height="52" viewBox="0 0 56 56" fill="none">
             <rect width="56" height="56" rx="14" fill="#E0F2FE"/>
             <circle cx="28" cy="28" r="14" stroke="#38BDF8" stroke-width="4"/>
             <path d="M28 21V29" stroke="#0369A1" stroke-width="4" stroke-linecap="round"/>
             <circle cx="28" cy="35" r="2.2" fill="#0369A1"/>
           </svg>
-        </div>
+        </a>
       </div>
 
       <div class="coluna">
         <h3>Concluídas</h3>
-        <div class="cartao-resumo cartao-resumo-flex">
+        <a href="concluidas.html" class="cartao-resumo cartao-resumo-flex" style="text-decoration: none; color: inherit;">
           <div>
-            <span>Finalizadas</span>
+            <span>Já feitas</span>
             <strong id="qtd-concluidas" class="numero">0</strong>
           </div>
-          <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="52" height="52" viewBox="0 0 56 56" fill="none">
             <rect width="56" height="56" rx="14" fill="#BAE6FD"/>
             <circle cx="28" cy="28" r="14" fill="#0284C7"/>
             <path d="M22 28L26 32L35 23" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
-        </div>
+        </a>
       </div>
     </section>
   </main>
